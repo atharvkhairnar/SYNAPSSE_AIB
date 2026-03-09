@@ -1,6 +1,8 @@
-node_modules
+touch node_modules
+backend/node_modules
+synapsse-frontend/node_modules
+*.zip
 dist
 .env
-*.zip
-*.pdf
-*.txt
+.DS_Store
+
